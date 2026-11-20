@@ -9,37 +9,108 @@ Write documents, work with spreadsheets, build presentations, capture notes and 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
 
-## Windows interface previews
+## See the current Windows interface
 
-These application screenshots show earlier Office 0.4.47 and Encryptor 0.1.1 interfaces. They are historical previews, not captures of the latest package or installer. Document contents are synthetic examples. The explanatory diagrams below are separate from these application captures.
+Actual native Windows application captures from the runtime prepared for Office 0.4.56 and Encryptor 0.1.10. Document contents are synthetic examples. Light and dark views are shown; explanatory diagrams below are separate.
 
-![Belge Secure Office Windows interface](docs/images/office-windows.jpg)
+![Belge Secure Office, light interface](docs/images/office-windows.jpg)
 
-One Office window with Docs, Sheets, Slides, PDF and Notes tabs.
+The Office home screen, with local document choices and a direct Encryptor launch.
 
-![Belge Secure Docs Windows interface](docs/images/docs-windows.jpg)
+<details>
+<summary>Office: dark interface</summary>
 
-A project brief open for editing in Docs.
+![Belge Secure Office, dark interface](docs/images/office-windows-dark.jpg)
 
-![Belge Secure Sheets Windows interface](docs/images/sheets-windows.jpg)
+</details>
+
+![Belge Secure Docs, light interface](docs/images/docs-windows.jpg)
+
+A project brief open for editing, alongside the other applications in one tabbed workspace.
+
+<details>
+<summary>Docs: dark interface</summary>
+
+![Belge Secure Docs, dark interface](docs/images/docs-windows-dark.jpg)
+
+</details>
+
+![Belge Secure Sheets, light interface](docs/images/sheets-windows.jpg)
 
 A synthetic project budget in Sheets.
 
-![Belge Secure Slides Windows interface](docs/images/slides-windows.jpg)
+<details>
+<summary>Sheets: dark interface</summary>
+
+![Belge Secure Sheets, dark interface](docs/images/sheets-windows-dark.jpg)
+
+</details>
+
+![Belge Secure Slides, light interface](docs/images/slides-windows.jpg)
 
 A three-slide project presentation in Slides.
 
-![Belge Secure Notes Windows interface](docs/images/notes-windows.jpg)
+<details>
+<summary>Slides: dark interface</summary>
 
-A reference-image note with a notebook, tags and written context. The sample image was prepared for this preview.
+![Belge Secure Slides, dark interface](docs/images/slides-windows-dark.jpg)
 
-![Belge Secure Pdf Windows interface](docs/images/pdf-windows.jpg)
+</details>
 
-A review copy open in PDF.
+![Belge Secure Notes, light interface](docs/images/notes-windows.jpg)
 
-![Belge Secure Encryptor Windows interface](docs/images/encryptor-windows.jpg)
+A project reference and review checklist in a local notebook.
+
+<details>
+<summary>Notes: dark interface</summary>
+
+![Belge Secure Notes, dark interface](docs/images/notes-windows-dark.jpg)
+
+</details>
+
+![Belge Secure PDF, light interface](docs/images/pdf-windows.jpg)
+
+A synthetic review copy open in PDF.
+
+<details>
+<summary>PDF: dark interface</summary>
+
+![Belge Secure PDF, dark interface](docs/images/pdf-windows-dark.jpg)
+
+</details>
+
+![Belge Secure Encryptor, light interface](docs/images/encryptor-windows.jpg)
 
 The independent Encryptor, ready to encrypt or decrypt a file.
+
+<details>
+<summary>Encryptor: dark interface</summary>
+
+![Belge Secure Encryptor, dark interface](docs/images/encryptor-windows-dark.jpg)
+
+</details>
+
+### The installer design
+
+Non-installing native previews matching the current installer design. These captures show the welcome screen; no installation was performed for these images.
+
+![office installer design, light](docs/images/installer-office-light.jpg)
+
+<details>
+<summary>Office installer: dark interface</summary>
+
+![office installer design, dark](docs/images/installer-office-dark.jpg)
+
+</details>
+
+![encryptor installer design, light](docs/images/installer-encryptor-light.jpg)
+
+<details>
+<summary>Encryptor installer: dark interface</summary>
+
+![encryptor installer design, dark](docs/images/installer-encryptor-dark.jpg)
+
+</details>
 
 ## Choose how your work is saved.
 
