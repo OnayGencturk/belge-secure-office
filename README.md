@@ -6,104 +6,26 @@ Write documents, work with spreadsheets, build presentations, capture notes and 
 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
-## Explore the workspace
+## A workspace that fits the task.
 
-![Belge Secure Office, light interface](docs/images/office-windows.jpg)
+Keep the tools around your document, narrow the sidebar to an icon rail, or switch to full view when you want more room. Your open documents remain together in the Office tab bar.
 
-The Office home screen, with local document choices and a direct Encryptor launch.
+![Belge Secure Office with Docs and expanded controls](docs/images/workspace-docs-expanded-light.jpg)
+
+| Compact panels | Full-screen workspace |
+| --- | --- |
+| [![Belge Secure Docs: compact panels, light theme](docs/images/workspace-docs-compact-light.jpg)](docs/images/workspace-docs-compact-light.jpg) | [![Belge Secure Docs: full-screen workspace, light theme](docs/images/workspace-docs-fullscreen-light.jpg)](docs/images/workspace-docs-fullscreen-light.jpg) |
 
 <details>
-<summary>Office: dark interface</summary>
+<summary>See the same workspace in the dark appearance</summary>
 
-![Belge Secure Office, dark interface](docs/images/office-windows-dark.jpg)
+| Expanded workspace | Compact panels | Full-screen workspace |
+| --- | --- | --- |
+| [![Belge Secure Docs: expanded workspace, dark theme](docs/images/workspace-docs-expanded-dark.jpg)](docs/images/workspace-docs-expanded-dark.jpg) | [![Belge Secure Docs: compact panels, dark theme](docs/images/workspace-docs-compact-dark.jpg)](docs/images/workspace-docs-compact-dark.jpg) | [![Belge Secure Docs: full-screen workspace, dark theme](docs/images/workspace-docs-fullscreen-dark.jpg)](docs/images/workspace-docs-fullscreen-dark.jpg) |
 
 </details>
 
-![Belge Secure Docs, light interface](docs/images/docs-windows.jpg)
-
-A project brief open for editing, alongside the other applications in one tabbed workspace.
-
-<details>
-<summary>Docs: dark interface</summary>
-
-![Belge Secure Docs, dark interface](docs/images/docs-windows-dark.jpg)
-
-</details>
-
-![Belge Secure Sheets, light interface](docs/images/sheets-windows.jpg)
-
-A synthetic project budget in Sheets.
-
-<details>
-<summary>Sheets: dark interface</summary>
-
-![Belge Secure Sheets, dark interface](docs/images/sheets-windows-dark.jpg)
-
-</details>
-
-![Belge Secure Slides, light interface](docs/images/slides-windows.jpg)
-
-A three-slide project presentation in Slides.
-
-<details>
-<summary>Slides: dark interface</summary>
-
-![Belge Secure Slides, dark interface](docs/images/slides-windows-dark.jpg)
-
-</details>
-
-![Belge Secure Notes, light interface](docs/images/notes-windows.jpg)
-
-A project reference and review checklist in a local notebook.
-
-<details>
-<summary>Notes: dark interface</summary>
-
-![Belge Secure Notes, dark interface](docs/images/notes-windows-dark.jpg)
-
-</details>
-
-![Belge Secure PDF, light interface](docs/images/pdf-windows.jpg)
-
-A synthetic review copy open in PDF.
-
-<details>
-<summary>PDF: dark interface</summary>
-
-![Belge Secure PDF, dark interface](docs/images/pdf-windows-dark.jpg)
-
-</details>
-
-![Belge Secure Encryptor, light interface](docs/images/encryptor-windows.jpg)
-
-The independent Encryptor, ready to encrypt or decrypt a file.
-
-<details>
-<summary>Encryptor: dark interface</summary>
-
-![Belge Secure Encryptor, dark interface](docs/images/encryptor-windows-dark.jpg)
-
-</details>
-
-### The installer design
-
-![office installer design, light](docs/images/installer-office-light.jpg)
-
-<details>
-<summary>Office installer: dark interface</summary>
-
-![office installer design, dark](docs/images/installer-office-dark.jpg)
-
-</details>
-
-![encryptor installer design, light](docs/images/installer-encryptor-light.jpg)
-
-<details>
-<summary>Encryptor installer: dark interface</summary>
-
-![encryptor installer design, dark](docs/images/installer-encryptor-dark.jpg)
-
-</details>
+[Compare Docs, Slides and PDF working views](docs/WORKSPACE-VIEWS.md) · [Explore every application and the installer](docs/APPLICATION-GALLERY.md)
 
 ## Choose how your work is saved.
 
