@@ -17,7 +17,7 @@ The Office home screen, with local document choices and a direct Encryptor launc
 
 ![Belge Secure Docs, light interface](images/workspace-docs-expanded-light.jpg)
 
-A project brief open for editing, alongside the other applications in one tabbed workspace.
+A project report open for editing, alongside the other applications in one tabbed workspace.
 
 <details>
 <summary>Docs: dark interface</summary>
@@ -39,7 +39,7 @@ A project budget in Sheets.
 
 ![Belge Secure Slides, light interface](images/workspace-slides-expanded-light.jpg)
 
-A three-slide project presentation in Slides.
+A project presentation in Slides, with a slide list and speaker notes.
 
 <details>
 <summary>Slides: dark interface</summary>
@@ -81,22 +81,31 @@ The independent Encryptor, ready to encrypt or decrypt a file.
 
 </details>
 
-### The installer design
+## Setup
 
-![office installer design, light](images/installer-office-light.jpg)
-
-<details>
-<summary>Office installer: dark interface</summary>
-
-![office installer design, dark](images/installer-office-dark.jpg)
-
-</details>
-
-![encryptor installer design, light](images/installer-encryptor-light.jpg)
+![encryptor setup, light](images/installer-encryptor-light.jpg)
 
 <details>
 <summary>Encryptor installer: dark interface</summary>
 
-![encryptor installer design, dark](images/installer-encryptor-dark.jpg)
+![encryptor setup, dark](images/installer-encryptor-dark.jpg)
 
 </details>
+
+## Shared settings, familiar controls
+
+![Office settings, light appearance](images/office-settings-light.jpg)
+
+Choose language, appearance and tool-button display in tabbed settings. Editing, work/security, connections and support have their own sections.
+
+<details><summary>Dark appearance</summary>
+
+![Office settings, dark appearance](images/office-settings-dark.jpg)
+
+</details>
+
+## Connect to Belge Secure Library
+
+Keep personal local work, Business local work and Library work as deliberate choices. A separately installed Library server brings personal and shared areas to Office.
+
+[Explore Belge Secure Library](https://github.com/OnayGencturk/belge-secure-library) · [Connect Office](LIBRARY.md)

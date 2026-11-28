@@ -1,88 +1,96 @@
 # Belge Secure Office
 
-**Work fully encrypted when you need to.**
+**Work fully encrypted when you need to. Keep your files under your control.**
 
-Write documents, work with spreadsheets, build presentations, capture notes and finish PDFs in one tabbed workspace. When confidentiality matters, work with Bsecure files and keep supported saves and autosaves encrypted. Your everyday tools and your file-protection choices belong to the same workflow.
+Write documents, work with spreadsheets, build presentations, collect notes and finish PDFs in one tabbed workspace. Create familiar DOCX, XLSX and PPTX files, or keep supported saves and autosaves protected in Bsecure format. The independent Encryptor extends the same protection to photos, videos, archives and other files.
+
+Data protection is the family's focus. Office and Library are being developed with NIS2 cybersecurity objectives and GDPR data-protection principles in mind: encrypted document workflows, controlled access and keeping data where you choose. These capabilities support your organisation's security processes; legal compliance also depends on how the system is deployed and operated.
+
+[Explore the applications](#one-family-for-the-whole-job) · [Choose how you work](#choose-where-your-work-belongs) · [See the workspace](docs/APPLICATION-GALLERY.md) · [Get started](docs/GETTING-STARTED.md)
 
 > **Development preview — not a finished product.** This software is still being designed and developed. It may contain defects or security vulnerabilities and may lose data or produce incorrect results. It is provided as is, without warranties or legal assurance to the extent permitted by law. Assess suitability, keep independent backups and verify important results. Read the [licence and development-stage terms](LICENSE) before accepting them or exercising the licensed permissions. Mandatory legal rights remain protected.
 
-## A workspace that fits the task.
-
-Keep the tools around your document, narrow the sidebar to an icon rail, or switch to full view when you want more room. Your open documents remain together in the Office tab bar.
-
-![Belge Secure Office with Docs and expanded controls](docs/images/workspace-docs-expanded-light.jpg)
-
-| Compact panels | Full-screen workspace |
-| --- | --- |
-| [![Belge Secure Docs: compact panels, light theme](docs/images/workspace-docs-compact-light.jpg)](docs/images/workspace-docs-compact-light.jpg) | [![Belge Secure Docs: full-screen workspace, light theme](docs/images/workspace-docs-fullscreen-light.jpg)](docs/images/workspace-docs-fullscreen-light.jpg) |
+![A report open in the Belge Secure Office workspace, with a workbook, presentation, note and PDF in neighbouring tabs](docs/images/workspace-docs-expanded-light.jpg)
 
 <details>
-<summary>See the same workspace in the dark appearance</summary>
+<summary>The same workspace in the dark appearance</summary>
 
-| Expanded workspace | Compact panels | Full-screen workspace |
-| --- | --- | --- |
-| [![Belge Secure Docs: expanded workspace, dark theme](docs/images/workspace-docs-expanded-dark.jpg)](docs/images/workspace-docs-expanded-dark.jpg) | [![Belge Secure Docs: compact panels, dark theme](docs/images/workspace-docs-compact-dark.jpg)](docs/images/workspace-docs-compact-dark.jpg) | [![Belge Secure Docs: full-screen workspace, dark theme](docs/images/workspace-docs-fullscreen-dark.jpg)](docs/images/workspace-docs-fullscreen-dark.jpg) |
+![Belge Secure Office with Docs in the dark appearance](docs/images/workspace-docs-expanded-dark.jpg)
 
 </details>
 
-[Compare Docs, Slides and PDF working views](docs/WORKSPACE-VIEWS.md) · [Explore every application and the installer](docs/APPLICATION-GALLERY.md)
+## One family for the whole job
 
-## Choose how your work is saved.
+Your report, its figures, the presentation and the final PDF belong to the same project. Keep them together, move from one tab to the next, and use the right editor without leaving your workspace.
 
-Create familiar DOCX, XLSX and PPTX files, or save supported work in the encrypted Bsecure format. A Bsecure file carries encrypted content and requires the correct password to open. This protects the file itself, beyond an on-screen permission to edit.
+| Application | What you can do |
+| --- | --- |
+| [**Docs**](https://github.com/OnayGencturk/belge-secure-docs) | Write and structure documents, work from templates, review personal information and prepare the copy you share. |
+| [**Sheets**](https://github.com/OnayGencturk/belge-secure-sheets) | Organise records, build calculations, analyse tables and turn figures into clear reports. |
+| [**Slides**](https://github.com/OnayGencturk/belge-secure-slides) | Build presentations, edit content on the slide and keep speaker notes separate from the audience view. |
+| [**Notes**](https://github.com/OnayGencturk/belge-secure-notes) | Keep written notes, screen clips and next actions together in local notebooks. |
+| [**PDF**](https://github.com/OnayGencturk/belge-secure-pdf) | Edit and organise pages, work with forms, sign compatible documents, use local OCR and prepare verified archives. |
+| [**Encryptor**](https://github.com/OnayGencturk/belge-secure-encryptor) | Encrypt or decrypt individual files up to 16 GiB, including formats outside Office. |
 
-Turn on encrypted work, choose a password for each file or use an optional personal standard, and continue with normal saving and autosaving. Prepare a separate copy with a different password while keeping the original password and save target.
+[Explore the applications and their working views](docs/APPLICATION-GALLERY.md).
 
-![Belge Secure promotional diagram or header](docs/images/office-en.png)
+## Choose where your work belongs
 
-## One workspace. From one tab to the next.
+**Personal local** keeps everyday work on your computer or an accessible folder. No Library account or document upload is required for core local editing, local OCR or Bsecure file protection.
 
-Keep Docs, Sheets, Slides, Notes and PDF together in the same Office window. Move between a report, its figures, research notes and the presentation built from them. Use full-screen mode when you want more room, or move a tab into another window.
+**Business local** adds administrator-managed save destinations, starting templates and protection rules. An organisation can set its protection standard while retaining application-specific choices, such as approved folders for financial workbooks and PDF output.
 
-A report can begin in Docs, continue as a PDF, be signed with a compatible card or certificate and be retained as a Bsecure copy. Work can also begin with an encrypted document you received: open it, edit it and save a protected copy for someone else. These are examples, not a fixed sequence.
+**Work in Library** connects Office to a separately installed Belge Secure Library server. Sign in, choose an organisation and an authorised personal or shared area, then open and save documents there. Local work remains available when you do not want to connect.
 
-![Belge Secure promotional diagram or header](docs/images/connected-workspace-en.png)
+![Choose a working method and connect to a Library from Office](docs/images/office-library-light.jpg)
 
-## Your files, on the storage you choose.
+The Library server has its own installation and administration. It is not installed by the Office or Encryptor setup. [Learn about Library](https://github.com/OnayGencturk/belge-secure-library) · [Connect Office to a Library](docs/LIBRARY.md).
 
-Core document work, local OCR and Bsecure encryption run on your computer. No document upload or Belge account is required for those tasks. Use local folders or accessible network locations that fit the way you already work.
+## The file itself can be encrypted
 
-The independent Encryptor extends the same Bsecure format beyond office documents. Protect photos, videos, archives and other individual files, or let a recipient decrypt a shared file without installing the complete Office suite.
+Create ordinary Office files for familiar compatibility, or choose Bsecure when the content needs password-based encryption. A Bsecure file contains encrypted, authenticated content and needs the correct password to open. Renaming the file or opening it as text does not reveal the original document.
 
-Office includes Encryptor as a required component; the standalone Encryptor installer is also available without the Office editors. When both are installed for the same Windows user, they use one shared Bsecure engine. Compatible engine updates serve both applications, and uninstalling one keeps the engine while another installed application still needs it.
+Turn on encrypted work, choose a password for each file or use an optional personal standard, and continue with supported normal saves and autosaves. Prepare a separate copy with a different password while keeping the original working target. In Business and Library workflows, the administrator manages the applicable rules.
 
-## Keep a way back.
+Office includes Encryptor as a required component. Encryptor also installs independently for people who only need file protection. Installations for the same Windows user use one shared Bsecure engine; compatible engine updates serve both, and removing one application keeps the engine while another still needs it.
 
-Use encrypted version history to revisit an earlier stage or name a useful checkpoint, such as “before signing”. Open an earlier copy without replacing the current document, and inspect retained interrupted-save versions in a separate tab.
+![The Bsecure file protection workflow](docs/images/encrypted-cycle-en.png)
 
-Autosave helps you continue working; separate copies and version history give you deliberate choices when reviewing, recovering or sharing. Retention settings still apply, so history is not a permanent backup.
+## Keep your attention on the document
 
-![Belge Secure promotional diagram or header](docs/images/encrypted-cycle-en.png)
+Keep editing while supported saves, encryption and Library transfers run in the background. The document's save status tells you whether work is unsaved, saving, saved or needs attention. Check it before closing or disconnecting; a background operation is complete only when its result is confirmed.
 
-## For organisations that want to retain control of their data.
+Use full view for more room, fold the left navigation into an icon rail, or keep the tools visible. Slides retains its slide list and speaker notes in editing full view. Audience presentation remains a separate mode.
 
-Business lets an administrator choose approved save destinations, starting templates and a company protection-password standard. Apply shared rules where they belong and retain application-specific choices, such as separate destinations for finance workbooks and PDF output.
+| Compact panels | Full-screen working |
+| --- | --- |
+| [![Docs with compact panels](docs/images/workspace-docs-compact-light.jpg)](docs/images/workspace-docs-compact-light.jpg) | [![Docs in full-screen working view](docs/images/workspace-docs-fullscreen-light.jpg)](docs/images/workspace-docs-fullscreen-light.jpg) |
 
-Review and apply company, department or project profiles. Manage history retention and certificate-trust preferences, and inspect local audit events that omit document content and passwords. These controls govern Belge Secure operations; they do not replace Windows permissions or a complete data-loss-prevention system.
+## Make the workspace yours
 
-![Belge Secure promotional diagram or header](docs/images/business-control-en.png)
+Start a blank document directly or choose a template with a visual preview. Reusable documents, workbooks and presentations are organised by language, including Turkish, English, French, Dutch (Belgium) and German.
 
-## Choose the right tool, keep the same protection approach.
+Settings are grouped into focused tabs rather than one long page: appearance, editing preferences, working methods and protection, connections, support and product information. Choose light, dark or system appearance and labelled or icon-only tools. Document colours remain part of the document.
 
-Docs brings writing and privacy review together. Sheets turns records into calculations and reports. Slides separates the speaker workspace from the audience view. Notes can turn a selected screen region directly into a new note. PDF brings document finishing, signing and verified archiving into the same family.
+![The shared tabbed settings in Docs](docs/images/office-settings-light.jpg)
 
-Explore each application below for the jobs it handles in depth. The applications can also run independently; Encryptor remains a separate utility accessible from the Office start screen.
+[Settings and appearance](docs/SETTINGS.md) · [Compare working views](docs/WORKSPACE-VIEWS.md).
 
-- [**Belge Secure Docs**](https://github.com/OnayGencturk/belge-secure-docs) — Write and structure documents, review hidden or personal information and prepare the copy you share.
-- [**Belge Secure Sheets**](https://github.com/OnayGencturk/belge-secure-sheets) — Clean records, build calculations and reports, and keep the workbook’s storage and protection choices close.
-- [**Belge Secure Slides**](https://github.com/OnayGencturk/belge-secure-slides) — Prepare the presentation and use a separate speaker console while sharing only the audience view.
-- [**Belge Secure Notes**](https://github.com/OnayGencturk/belge-secure-notes) — Turn a selected screen region directly into a new note, then keep the image, explanation and tasks together.
-- [**Belge Secure PDF**](https://github.com/OnayGencturk/belge-secure-pdf) — Finish documents, inspect privacy, choose signing methods and prepare verified archives or protected copies.
-- [**Belge Secure Encryptor**](https://github.com/OnayGencturk/belge-secure-encryptor) — Protect individual files up to 16 GiB, beyond Office formats, using the same local Bsecure format.
+## Keep a way back
+
+Use encrypted version history to revisit an earlier stage or name a checkpoint, such as before signing. Open an earlier copy without replacing the current document, and review retained interrupted-save versions separately. Retention limits apply; history is not a permanent backup.
+
+A report can begin in Docs, continue as a PDF, be signed with a compatible card or certificate and be retained as a protected copy. Work can also begin with an encrypted file you received: open it, edit it and prepare the copy the next recipient needs.
+
+## For organisations that retain control of their data
+
+Business profiles connect company, department or project rules to the work. Administrators can manage approved destinations, templates, protection requirements, history retention and certificate-trust preferences. Local audit events omit document contents and passwords. Application rules complement Windows permissions; they are not a system-wide data-loss-prevention service.
+
+Library adds server-managed users, roles, personal and shared areas, encrypted storage and browser administration. Your IT team chooses the server and storage. Live simultaneous co-editing is not included in the current Library workflow.
 
 ## Before you rely on it
 
-Review important imported documents and exported results before sharing them. Installers are distributed separately.
+Review important imported documents and exported results before sharing. Installation packages are supplied separately; do not assume an older installation contains every feature shown here.
 
 <details>
 <summary>Scope, protection and compatibility</summary>
@@ -101,7 +109,7 @@ Keep a strong, unique password: there is no password recovery. Some format metad
 
 ### How large can files be?
 
-The standalone Encryptor admits individual files up to 16 GiB (about 17.2 GB). Office’s Bsecure document-saving workflow has a separate 150 MiB plaintext-document limit. Supported storage and sufficient disk space are required. The stated maximum is an enforced limit, not a full-size performance-benchmark claim.
+The standalone Encryptor admits individual files up to 16 GiB (about 17.2 GB). Office uses a separate 150 MiB document-content limit for Docs, Sheets, Slides and PDF processing and for Bsecure document saves. Notes protected-copy operations also use this limit. Office–Library document transfer reserves 64 KiB within that allowance; server quotas can further restrict storage. Supported storage and sufficient disk space are required. Processing time depends on file size, document complexity and available hardware.
 
 </details>
 
