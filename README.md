@@ -90,6 +90,8 @@ Business profiles connect company, department or project rules to the work. Admi
 
 Library adds server-managed users, roles, personal and shared areas, encrypted storage and browser administration. Your IT team chooses the server and storage. Live simultaneous co-editing is not included in the current Library workflow.
 
+[Read the security and privacy overview](docs/SECURITY-AND-PRIVACY.md) for the protection applied by Personal, Business and Library workflows, including classification, controls for supported output and recovery, and how those tools can support organisational safeguards.
+
 ## Before you rely on it
 
 Review important imported documents and exported results before sharing. Installation packages are supplied separately; do not assume an older installation contains every feature shown here.
