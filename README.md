@@ -34,6 +34,8 @@ Your report, its figures, the presentation and the final PDF belong to the same 
 
 [Explore the applications and their working views](docs/APPLICATION-GALLERY.md).
 
+[PDF visual and certificate signing](https://github.com/OnayGencturk/belge-secure-pdf/blob/main/docs/PDF-SIGNING.md) · [Library sign-in, roles and encrypted storage](https://github.com/OnayGencturk/belge-secure-library/blob/main/docs/USER-GUIDE.md#set-up-access-and-encrypted-storage) · [Office and Encryptor file exchange](https://github.com/OnayGencturk/belge-secure-encryptor#the-same-format-with-or-without-office)
+
 ## Choose where your work belongs
 
 **Personal local** keeps everyday work on your computer or an accessible folder. No Library account or document upload is required for core local editing, local OCR or Bsecure file protection.

@@ -30,6 +30,8 @@ Docs offers standard Word/DOCX protection separately from Bsecure. PDF offers st
 
 The standalone Encryptor supports individual files up to **16 GiB**. Office's Bsecure document-saving workflow has a separate **150 MiB plaintext-document limit**. Keep sufficient supported storage for source, temporary work and output. File encryption does not protect plaintext in an open application's memory or a compromised computer.
 
+For password-protected Bsecure files, choose a password from **12 to 1,024 characters**. Business and library settings can govern which protection options are available.
+
 Keep passwords safely: the application cannot reset a lost file password. Ordinary existing files are not encrypted retroactively. Notes' ordinary local notebook store is distinct from a protected notebook backup or Library-managed document.
 
 ## Keep editing while work is saved
@@ -85,6 +87,8 @@ Business rules complement Windows permissions and deployment policy; they are no
 Use print preview and the Windows print dialog for output. The editors can export supported PDF copies for the PDF tab. PDF adds page work, forms, local OCR, table extraction, compatible certificate signing and folder archiving.
 
 A visual signature is distinct from a certificate signature. Card signing depends on compatible hardware, middleware and certificates. A local device-clock record is not a trusted timestamp or a compliance certification. Review important output and signature results before relying on them.
+
+[Follow the PDF visual and certificate signing guide](https://github.com/OnayGencturk/belge-secure-pdf/blob/main/docs/PDF-SIGNING.md) for the two workflows and regional requirements.
 
 ## Installation and availability
 
