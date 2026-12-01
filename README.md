@@ -36,6 +36,14 @@ Your report, its figures, the presentation and the final PDF belong to the same 
 
 [PDF visual and certificate signing](https://github.com/OnayGencturk/belge-secure-pdf/blob/main/docs/PDF-SIGNING.md) · [Library sign-in, roles and encrypted storage](https://github.com/OnayGencturk/belge-secure-library/blob/main/docs/USER-GUIDE.md#set-up-access-and-encrypted-storage) · [Office and Encryptor file exchange](https://github.com/OnayGencturk/belge-secure-encryptor#the-same-format-with-or-without-office)
 
+## Technical architecture
+
+Office brings dedicated document engines into one tabbed workspace. The diagram follows shared services and the save lifecycle through to local files, Bsecure protection and the optional Library server.
+
+![Belge Secure Office architecture showing editor adapters, shared services, the save lifecycle and local or Library storage](docs/images/technical-architecture-en.webp)
+
+[Read the technical architecture and follow the data flow](https://www.belgesecureoffice.com/en/architecture/#technical-flow).
+
 ## Choose where your work belongs
 
 **Personal local** keeps everyday work on your computer or an accessible folder. No Library account or document upload is required for core local editing, local OCR or Bsecure file protection.
