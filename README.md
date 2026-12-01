@@ -42,7 +42,7 @@ Office brings dedicated document engines into one tabbed workspace. The diagram 
 
 ![Belge Secure Office architecture showing editor adapters, shared services, the save lifecycle and local or Library storage](docs/images/technical-architecture-en.webp)
 
-[Read the technical architecture and follow the data flow](https://www.belgesecureoffice.com/en/architecture/#technical-flow).
+[Read the technical architecture and follow the data flow](docs/TECHNICAL-ARCHITECTURE.md#save-and-recovery-flow).
 
 ## Choose where your work belongs
 
