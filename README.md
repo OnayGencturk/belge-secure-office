@@ -100,6 +100,10 @@ Library adds server-managed users, roles, personal and shared areas, encrypted s
 
 [Read the security and privacy overview](docs/SECURITY-AND-PRIVACY.md) for the protection applied by Personal, Business and Library workflows, including classification, controls for supported output and recovery, and how those tools can support organisational safeguards.
 
+## Windows installation
+
+**Alpha 1** is being prepared as a Windows x64 development preview. The [installation guide](docs/INSTALLATION.md) covers ZIP verification, setup and upgrades in five languages. The public package will be listed on [GitHub Releases](https://github.com/OnayGencturk/belge-secure-office/releases) when available.
+
 ## Before you rely on it
 
 Review important imported documents and exported results before sharing. Installation packages are supplied separately; do not assume an older installation contains every feature shown here.
