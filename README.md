@@ -1,6 +1,6 @@
 # Belge Secure Office
 
-**Windows x64 · Alpha 1** · [Download Belge Secure Office (.zip)](https://github.com/OnayGencturk/belge-secure-office/releases/download/v0.4.63-alpha.1/BelgeSecure-Office-Alpha-1-Windows-x64.zip) · [Installation guide](docs/INSTALLATION.md)
+**Windows x64 · Alpha 1.v002** · [Download Belge Secure Office (.zip)](https://github.com/OnayGencturk/belge-secure-office/releases/download/v0.4.63-alpha.1.v002/BelgeSecure-Office-Alpha-1-v002-Windows-x64.zip) · [Installation guide](docs/INSTALLATION.md)
 
 **Work fully encrypted when you need to. Keep your files under your control.**
 
@@ -104,7 +104,7 @@ Library adds server-managed users, roles, personal and shared areas, encrypted s
 
 ## Windows installation
 
-**Alpha 1** is available as a Windows x64 development preview. The [installation guide](docs/INSTALLATION.md) covers ZIP verification, setup and upgrades in five languages. See the [Alpha 1 release and SHA-256 checksum](https://github.com/OnayGencturk/belge-secure-office/releases/tag/v0.4.63-alpha.1).
+**Alpha 1.v002** is available as a Windows x64 development preview. The [installation guide](docs/INSTALLATION.md) covers ZIP verification, setup and upgrades in five languages. See the [Alpha 1 release and SHA-256 checksum](https://github.com/OnayGencturk/belge-secure-office/releases/tag/v0.4.63-alpha.1.v002).
 
 ## Before you rely on it
 
